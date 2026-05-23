@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  font-family: 'Mokoto';
+  src: url('./assets/fonts/mokoto.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+:root {
+  --bg: #080810;
+  --bg2: #0e0e1a;
+  --card: #12121f;
+  --card-hover: #1a1a2e;
+  --border: #1e1e35;
+  --accent: #00f0ff;
+  --accent2: #7b5cf0;
+  --accent-glow: rgba(0, 240, 255, 0.15);
+  --text: #e8e8f0;
+  --text-muted: #6b6b8a;
+  --white: #ffffff;
+  --wp-green: #25D366;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Mokoto', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent2); border-radius: 10px; }
